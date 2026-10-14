@@ -1,0 +1,2 @@
+Kerdom foldable airline ready wheelchairs that utilize a 24V 12Ah battery. Goes up to 3.73 mph.
+https://kerdom.com/collections/the-best-airline-approved-power-chairs/products/lightweight-travel-electric-wheelchair
