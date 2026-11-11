@@ -1,0 +1,3 @@
+https://www.litime.com/products/litime-12v-12ah-lifepo4-lithium-battery?variant=46704404857052&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_source=google&utm_medium=cpc&utm_campaign=12v_100ah_obm&utm_content=PLA_Feed&gad_source=1&gad_campaignid=23511292238&gclid=Cj0KCQiAnsvXBhCqARIsAHKgGNZOs2MQRAJNtiEcoJkdXMQ2KVk5HB4r109Yf0bBWmQN580GIfwV09MaAoX2EALw_wcB
+
+using two in series could provide an equivalent 24V 12Ah (288Wh) battery, two with these specifications fall under the requirements for the FAA. max discharge current in 5 seconds is 50A. roughly 3.4 lbs/battery.
