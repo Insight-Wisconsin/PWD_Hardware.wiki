@@ -1,0 +1,3 @@
+https://www.expertpower.us/products/12v-12ah-lifepo4-ep1212?variant=31934043947106&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&gad_source=1&gad_campaignid=17507703009&gclid=Cj0KCQiAnsvXBhCqARIsAHKgGNb-kHJbQQP9QGnfDhRTpQv37uTJqhU7z9zvQacO4in_54w554TKn70aAqDEEALw_wcB
+
+similar to the LiTime batteries except maybe a little more trustworthy. Max discharge is 35A for 10 seconds.
